@@ -59,12 +59,14 @@
 |<div align="center">szjslee@gmail.com</div>|<div align="center">jaerim1102@naver.com</div>|<div align="center">szjslee@gmail.com</div>|<div align="center">szjslee@gmail.com</div>|
 | <div align="center">**ISTJ**</div>                                                                                                                                                                                                                                                                              | <div align="center">**ESTP**</div>                                                                                                                                  | <div align="center">**ISFJ**</div>                                                                                                                                                                                                                                                                                     | <div align="center">**INFP**</div>                                                                                                                                   |
 
-
-
+<br/>
 
 🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;달력 수정 중&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♂️
+<br/>
 
-### 8월
+### 데일리 스크럼
+
+####  8월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  |  |  |  | 1 | 2 | 3 |
@@ -78,7 +80,7 @@
 
 
 
-### 9월
+#### 9월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **1** | **2** | **3** | **4** | **5** | **6** | **7** |
