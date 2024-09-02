@@ -67,6 +67,7 @@
 <br/>
 
 🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;달력 수정 중&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♂️
+
 <br/>
 
 ### 데일리 스크럼
