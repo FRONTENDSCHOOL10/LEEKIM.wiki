@@ -1,7 +1,7 @@
 <div align="center">
   <br />
   <br />
-  <img src="https://github.com/user-attachments/assets/ece9b157-7053-4d49-b40f-a9bb34341521" alt="졸전닷컴 글자 로고" width="300px">
+  <img src="https://github.com/user-attachments/assets/caab2c20-a40d-4e65-a269-b3d5c6d1c8e3" alt="졸전닷컴 글자 로고" width="300px">
   <br />
   <br />
 </div>
