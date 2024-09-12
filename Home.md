@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/410200be-86c7-45e8-930e-9b9f4aa7b78a" width="300px">
+  <br />
+  <br />
+  <img src="https://github.com/user-attachments/assets/ece9b157-7053-4d49-b40f-a9bb34341521" alt="졸전닷컴 글자 로고" width="300px">
+  <br />
+  <br />
 </div>
 
 <br />
