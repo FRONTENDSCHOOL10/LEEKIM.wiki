@@ -26,25 +26,26 @@
 
 <br/>
 
-# 컨벤션
+# 정보 구조도
+
+[바로가기](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
 <br/>
 
-<br/>
+# 🔖 컨벤션
 
-<br/>
+### 주요 Commit 컨벤션
+- Feat: 새로운 기능 추가
+- BugFix: 버그 수정
+- Modify: 코드 변경
+- Refactor: 리팩토링
+- Design: CSS 등 사용자 UI 디자인 변경
+- Remove: 파일 삭제 작업만 수행 시
 
-<br/>
+### Branch 컨벤션
+- feature/기능/해당 개발자 이름
+- 어떤 경우든 현재 브랜치에서는 관련된 작업만 하기
 
-<br/>
-
-테스트
-
-첫 화면이<br/>
-
-왜<br/>
-
-저렇게<br/>
-
-나오는지
-<br/>
+### 파일/폴더
+- 네이밍: camelCase
+- 컴포넌트: PascalCase
