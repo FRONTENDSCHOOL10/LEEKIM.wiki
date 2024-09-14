@@ -1,7 +1,7 @@
 <div align="center">
   <br />
   <br />
-  <img src="https://github.com/user-attachments/assets/caab2c20-a40d-4e65-a269-b3d5c6d1c8e3" alt="졸전닷컴 글자 로고" width="300px">
+  <img src="https://github.com/user-attachments/assets/caab2c20-a40d-4e65-a269-b3d5c6d1c8e3" alt="졸전닷컴 글자 로고" width="350px">
   <br />
   <br />
 </div>
@@ -39,13 +39,14 @@
 | **프레임워크/플랫폼/라이브러리**  |  [![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://ko.vitejs.dev/) [![alt text](https://img.shields.io/badge/Swiper-6332F6.svg?style=for-the-badge&logo=Swiper&logoColor=white)](https://swiperjs.com/) [<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white">](https://react.dev/) [<img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=Framer&logoColor=white">](https://www.framer.com/motion/animation/)                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | **디자인**                          | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                                     |
 | **협업** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) |
+| **배포** |<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white"> |
 
 <br /><br />
 
 
 ## 👥 팀을 소개합니다!
 
-[![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/2-2-b2695cb01496413cafb17d478e7d33d6)
+[![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=Netlify&logoColor=white)](https://www.notion.so/2-2-b2695cb01496413cafb17d478e7d33d6)
 
 
 ### 🎓 팀 명
