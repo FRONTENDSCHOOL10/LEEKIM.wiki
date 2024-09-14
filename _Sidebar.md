@@ -1,7 +1,7 @@
 # 🎈스프린트 
 
 <details>
-<summary>스프린트 회의</summary>
+<summary>202409~</summary>
 <div markdown="1">
 
 📆 [20240902](https://www.notion.so/24-09-02-w-f37f06482e2e4ed486c60430c1615a4b)
