@@ -26,7 +26,7 @@
 
 <br/>
 
-# 정보 구조도
+# 🧾 정보 구조도
 
 [바로가기](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
