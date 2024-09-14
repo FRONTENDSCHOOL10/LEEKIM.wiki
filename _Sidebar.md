@@ -8,7 +8,6 @@
 - 🤼 모르는 건 물어보기
 - 👍🏻 일하면 생색 내기
 
-<br/>
 
  # 🎈 개발 일정
 
@@ -18,15 +17,12 @@
 **09.16 ~ 09.22** 디자인 시안 스타일링, 페이지/컴포넌트 구현<br/>
 **09.23 ~ 09.24** 최종 발표 준비
 
-<br/>
 
 # 💬 [백로그](https://docs.google.com/spreadsheets/d/19v0DVY4vrXS3kVbXwpqC-7KdYRtMlnlSNQRPjpZXGLI/edit?pli=1&gid=0#gid=0)
 
-<br/>
 
 # 🧾 [정보 구조도](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
-<br/>
 
 # 🔖 컨벤션
 
