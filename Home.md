@@ -41,6 +41,22 @@
 | **협업** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) |
 | **배포** |<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white"> |
 
+<br/>
+
+### 🔧 프로젝트 주요 기능
+
+
+| 주요 기능 |  
+| --- |
+| 선택한 태그 및 필터에 의한 전시 리스트 제공 |
+| 전시회 검색 기능  |  
+| 회원가입 시 전시회 등록 기능  |  
+| 전시회 북마크 기능 |
+| 프로필 편집, 등록한 전시 보기 등의 마이페이지 정보 제공 |
+
+
+
+
 <br /><br />
 
 
@@ -64,37 +80,17 @@
 
 | ![image](https://github.com/user-attachments/assets/6e61b1fe-cdb8-46b6-8d29-382a2e6a565f)                                                                                                                                                                                                                   | ![image](https://github.com/user-attachments/assets/de7e706f-57a0-4bd5-9bfa-ca0cdaf9bd24)                                                                      | ![image](https://github.com/user-attachments/assets/512da204-c83c-4f04-a7f4-5d2b4778f397)                                                                                                                                                                                                                          | ![image](https://github.com/user-attachments/assets/63b770d5-acad-4979-a03c-0df77c0fccf3)                                                                       |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <div align="center"><p><mark>**발표자**</mark></p>**김시원**<br>Kim Siwon</div>                                                                                                                                                | <div align="center"><p><mark>**스크럼 마스터 / 디자이너**</mark></p>**김재림**<br>Kim Jaerim</div>|<div align="center"><p><mark>**문서 정리**</mark></p>**이지수**<br>Lee Jisoo</div>                                                                                                                                                   |<div align="center"><p><mark>**조장**</mark></p>**이진용**<br>Lee Jinyong</div>|
+| <div align="center"><p><mark>**발표자**</mark></p>**김시원**<br>Kim Siwon</div>                                                                                                                                                | <div align="center"><p><mark>**스크럼 마스터 / 디자인**</mark></p>**김재림**<br>Kim Jaerim</div>|<div align="center"><p><mark>**문서 정리**</mark></p>**이지수**<br>Lee Jisoo</div>                                                                                                                                                   |<div align="center"><p><mark>**조장**</mark></p>**이진용**<br>Lee Jinyong</div>|
 |<div align="center">[![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/chlyun) </div> | <div align="center">[![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/jaerim1102)</div> | <div align="center">[![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Jisoo0907)  </div> | <div align="center">[![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Lee-Jinyong) </div> |
 |<div align="center">rkdmf1306@gmail.com</div>|<div align="center">jaerim1102@naver.com</div>|<div align="center">&nbsp;&nbsp;&nbsp;&nbsp;szjslee@gmail.com&nbsp;&nbsp;&nbsp;&nbsp;</div>|<div align="center">&nbsp;&nbsp;&nbsp;&nbsp;yjy1480@gmail.com&nbsp;&nbsp;&nbsp;&nbsp;</div>|
 | <div align="center">**ISTJ**</div>                                                                                                                                                                                                                                                                              | <div align="center">**ESTP**</div>                                                                                                                                  | <div align="center">**ISFJ**</div>                                                                                                                                                                                                                                                                                     | <div align="center">**INFP**</div>                                                                                                                                   |
-
-### 데일리 스크럼
-
-날짜 클릭 시 해당 날짜 노션으로 이동합니다.
-
-####  8월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|  |  |  |  | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| 11 | 12 | 13 | 14 | 15 | 16 | 17 |
-| 18 | 19 | 20 | 21 | 22 | 23 | 24 |
-| 25 | [**26**](https://www.notion.so/24-08-26-3d49ab46149847cdba0bf14a5e8ef745?pvs=4) | [**27**](https://www.notion.so/24-08-27-bea463db2c36453492179bdcf17b7c2b?pvs=4) | [**28**](https://www.notion.so/24-08-28-6c988a5887c04d35830f1f711e4cc1dd?pvs=4) | [**29**](https://www.notion.so/24-08-29-0142843045c9471ea72af4d774b50289?pvs=4) | **30** | **31** |
-<br />
+|잘 끝마치고 반 이상이라도 완성하기|학업이랑 프로젝트 둘 중 어느 것에도 소홀해지지 않기|1인분 몫 하기|팀원들에게 도움 많이 되기, 수업 때 배웠던 것들 만이라도 확실하게 익히기
 
 
 
 
 
-#### 9월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **1** | [**2**](https://www.notion.so/24-09-02-w-f37f06482e2e4ed486c60430c1615a4b) | [**3**](https://www.notion.so/24-09-03-2b952b27e4b344e188fb36859805390f) | [**4**](https://www.notion.so/24-09-04-w-e2c2b8553c414e9ea85b93e97ed06859) | [**5**](https://www.notion.so/24-09-05-w-c1c3967cf7344a478812e0a2f8d3ef44) | **6** | **7** |
-| **8** | [**9**](https://www.notion.so/24-09-09-w-c562ce88c78f4e84969b2c7e775d93b2) | [**10**](https://www.notion.so/24-09-10-46b3f7f1e07d444f91fc3988a69ed94a) | [**11**](https://www.notion.so/24-09-11-w-6965ccdc5b204442b64583637397e887) | **12** | **13** | **14** |
-| **15** | **16** | **17** | **18** | **19** | **20** | **21** |
-| **22** | **23** | **24** | 25 | 26 | 27 | 28 |
-| 29 | 30 |  |  |  |  |  |
+
 
 
 </div>
