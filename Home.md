@@ -69,38 +69,4 @@
 |<div align="center">rkdmf1306@gmail.com</div>|<div align="center">jaerim1102@naver.com</div>|<div align="center">szjslee@gmail.com</div>|<div align="center">yjy1480@gmail.com</div>|
 | <div align="center">**ISTJ**</div>                                                                                                                                                                                                                                                                              | <div align="center">**ESTP**</div>                                                                                                                                  | <div align="center">**ISFJ**</div>                                                                                                                                                                                                                                                                                     | <div align="center">**INFP**</div>                                                                                                                                   |
 
-<br/>
-
-🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;달력 수정 중&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤸‍♂️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♀️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤸‍♂️
-
-<br/>
-
-### 데일리 스크럼
-
-날짜 클릭 시 해당 날짜 노션으로 이동합니다.
-
-####  8월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|  |  |  |  | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| 11 | 12 | 13 | 14 | 15 | 16 | 17 |
-| 18 | 19 | 20 | 21 | 22 | 23 | 24 |
-| 25 | [**26**](https://www.notion.so/24-08-26-3d49ab46149847cdba0bf14a5e8ef745?pvs=4) | [**27**](https://www.notion.so/24-08-27-bea463db2c36453492179bdcf17b7c2b?pvs=4) | [**28**](https://www.notion.so/24-08-28-6c988a5887c04d35830f1f711e4cc1dd?pvs=4) | [**29**](https://www.notion.so/24-08-29-0142843045c9471ea72af4d774b50289?pvs=4) | **30** | **31** |
-<br />
-
-
-
-
-
-#### 9월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **1** | [**2**](https://www.notion.so/24-09-02-w-f37f06482e2e4ed486c60430c1615a4b) | [**3**](https://www.notion.so/24-09-03-2b952b27e4b344e188fb36859805390f) | [**4**](https://www.notion.so/24-09-04-w-e2c2b8553c414e9ea85b93e97ed06859) | [**5**](https://www.notion.so/24-09-05-w-c1c3967cf7344a478812e0a2f8d3ef44) | **6** | **7** |
-| **8** | [**9**](https://www.notion.so/24-09-09-w-c562ce88c78f4e84969b2c7e775d93b2) | [**10**](https://www.notion.so/24-09-10-46b3f7f1e07d444f91fc3988a69ed94a) | [**11**](https://www.notion.so/24-09-11-w-6965ccdc5b204442b64583637397e887) | **12** | **13** | **14** |
-| **15** | **16** | **17** | **18** | **19** | **20** | **21** |
-| **22** | **23** | **24** | 25 | 26 | 27 | 28 |
-| 29 | 30 |  |  |  |  |  |
-<br />
-
 </div>
