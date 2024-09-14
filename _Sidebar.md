@@ -20,15 +20,11 @@
 
 <br/>
 
-# 💬 백로그
-
-[바로가기](https://docs.google.com/spreadsheets/d/19v0DVY4vrXS3kVbXwpqC-7KdYRtMlnlSNQRPjpZXGLI/edit?pli=1&gid=0#gid=0)
+# 💬 [백로그](https://docs.google.com/spreadsheets/d/19v0DVY4vrXS3kVbXwpqC-7KdYRtMlnlSNQRPjpZXGLI/edit?pli=1&gid=0#gid=0)
 
 <br/>
 
-# 🧾 정보 구조도
-
-[바로가기](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
+# 🧾 [정보 구조도](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
 <br/>
 
