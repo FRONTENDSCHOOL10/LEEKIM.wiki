@@ -1,5 +1,4 @@
 # 🎈스프린트 
-<br/>
 
 <details>
 <summary>스프린트 회의</summary>
