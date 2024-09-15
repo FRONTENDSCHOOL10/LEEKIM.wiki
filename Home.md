@@ -87,9 +87,10 @@
 | <div align="center">**ISTJ**</div>                                                                                                                                                                                                                                                                              | <div align="center">**ESTP**</div>                                                                                                                                  | <div align="center">**ISFJ**</div>                                                                                                                                                                                                                                                                                     | <div align="center">**INFP**</div>                                                                                                                                   |
 |잘 끝마치고 반 이상이라도 완성하기|학업이랑 프로젝트 둘 중 어느 것에도 소홀해지지 않기|1인분 몫 하기|팀원들에게 도움 많이 되기, 수업 때 배웠던 것들 만이라도 확실하게 익히기
 
+<br/>
+<br/>
 
-
-
+## 데일리 스크럼 및 스프린트는 오른쪽 Pages에서 확인 가능합니다!
 
 
 
