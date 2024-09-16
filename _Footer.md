@@ -1,1 +1,1 @@
-<div align="center">멋쟁이 사자처럼 프론트 엔드 스쿨 10기 **2조가 이김(LEE & KIM)** - **JJ.COM**</div>
+<div align="center">멋쟁이 사자처럼 프론트 엔드 스쿨 10기 2조가 이김(LEE & KIM) - JJ.COM</div>
