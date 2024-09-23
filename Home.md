@@ -41,22 +41,6 @@
 | **협업** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) |
 | **배포** |<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=Netlify&logoColor=white"> |
 
-<br/>
-
-### 🔧 프로젝트 주요 기능
-
-
-| 주요 기능 |  
-| --- |
-| 선택한 태그 및 필터에 의한 전시 리스트 제공 |
-| 전시회 검색 기능  |  
-| 로그인 / 회원가입 기능 |
-| 전시회 등록 기능  |  
-| 전시회 북마크 기능 |
-| 프로필 편집, 등록한 전시 보기 등의 마이페이지 정보 제공 |
-
-
-
 
 <br /><br />
 
