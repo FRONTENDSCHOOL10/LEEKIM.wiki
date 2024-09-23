@@ -28,6 +28,16 @@
 <br />
 <br />
 
+
+### 💁🏻 User Flow
+
+<br/>
+
+<img src="https://github.com/user-attachments/assets/40bb5b2e-fda1-4ce8-8f27-66a74ca713dc" width="750" height="400"/>
+
+<br/>
+<br/>
+
 ### 🛠️ 기술 스택 / 협업 툴
 
 
