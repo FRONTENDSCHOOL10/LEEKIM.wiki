@@ -33,7 +33,7 @@
 
 <br/>
 
-<img src="https://github.com/user-attachments/assets/6d7c5143-e932-4f1f-9d33-c589e8f0e923" width="750" height="500"/>
+<img src="https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac" alt="User Flow" width="800" height="500"/>
 
 <br/>
 <br/>
