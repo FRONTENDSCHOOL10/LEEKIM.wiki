@@ -23,7 +23,7 @@
 
 # 🧾 [정보 구조도](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
-# 🤼 [User Flow](https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac)
+# 🤼 [유저 플로우](https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac)
 
 # 🔖 컨벤션
 
