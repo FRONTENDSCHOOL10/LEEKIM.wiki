@@ -18,14 +18,12 @@
 **09.23 ~ 09.24**<br/> &nbsp;최종 발표 준비
 
 
-# 💬 [백로그](https://docs.google.com/spreadsheets/d/19v0DVY4vrXS3kVbXwpqC-7KdYRtMlnlSNQRPjpZXGLI/edit?pli=1&gid=0#gid=0){:target="_blank"}
+# 💬 [백로그](https://docs.google.com/spreadsheets/d/19v0DVY4vrXS3kVbXwpqC-7KdYRtMlnlSNQRPjpZXGLI/edit?pli=1&gid=0#gid=0)
 
 
-# 🧾 [정보 구조도](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1){:target="_blank"}
+# 🧾 [정보 구조도](https://www.figma.com/board/sdxg6MhqSbcmgmIR98BYQT/JJ.com?node-id=0-1&t=jFPwLLoUO03acfa5-1)
 
-# 🤼 [유저 플로우](https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac){:target="_blank"}
-
-# <a href="https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac" target="_blank">유저 플로우</a>
+# 🤼 [유저 플로우](https://github.com/user-attachments/assets/3417fe34-bcec-415b-8660-8d94a8eedcac)
 
 # 🔖 컨벤션
 
